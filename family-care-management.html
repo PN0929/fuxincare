@@ -570,6 +570,24 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
 <meta property="og:image:alt" content="福心照護管理 Fuxin Care Management">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.fuxincare.com.tw/og-image.jpg">
+<script>if(window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("fuxin-motion");</script>
+<style>
+
+.fuxin-chat-example{width:min(100%,332px)}
+.fuxin-illustrated-chat{display:block;width:100%;height:auto}
+.fuxin-chat-transcript{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+
+.fuxin-loop-stack{position:relative;width:100%;isolation:isolate}
+.fuxin-loop-stack .fuxin-illustrated-chat{position:relative;display:block;width:100%;height:auto}
+.fuxin-loop-layer{display:block;position:absolute;opacity:1;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+  html.fuxin-motion .fuxin-loop-layer{opacity:0}
+  html.fuxin-motion .fuxin-loop-stack[data-loop-ready] .fuxin-loop-layer{animation-duration:15.15s;animation-timing-function:linear;animation-iteration-count:infinite;animation-fill-mode:both;animation-play-state:paused}
+  html.fuxin-motion .fuxin-loop-stack[data-loop-ready][data-loop-active] .fuxin-loop-layer{animation-play-state:running}
+}
+@media print{html.fuxin-motion .fuxin-loop-layer{opacity:1!important;animation:none!important}}
+.fuxin-loop-layer-2{left:31.40243902%;top:32.45778612%;width:56.40243902%;height:11.69480926%;animation-name:fuxin-line-reply-2}@keyframes fuxin-line-reply-2{0%,13.86138614%{opacity:0}15.97359736%,96.83168317%{opacity:1}100%{opacity:0}}.fuxin-loop-layer-3{left:13.41463415%;top:46.15384615%;width:74.28861789%;height:13.88367730%;animation-name:fuxin-line-reply-3}@keyframes fuxin-line-reply-3{0%,29.37293729%{opacity:0}31.48514851%,96.83168317%{opacity:1}100%{opacity:0}}.fuxin-loop-layer-4{left:12.39837398%;top:60.78799250%;width:55.08130081%;height:15.38461538%;animation-name:fuxin-line-reply-4}@keyframes fuxin-line-reply-4{0%,45.21452145%{opacity:0}47.32673267%,96.83168317%{opacity:1}100%{opacity:0}}.fuxin-loop-layer-5{left:33.73983740%;top:76.98561601%;width:53.96341463%;height:11.69480926%;animation-name:fuxin-line-reply-5}@keyframes fuxin-line-reply-5{0%,61.71617162%{opacity:0}63.82838284%,96.83168317%{opacity:1}100%{opacity:0}}</style>
 </head>
 <body>
   <a class="skip-link" href="#top">跳至主要內容</a>
@@ -612,23 +630,16 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
     </div>
     <aside class="care-hero-aside" aria-label="固定管理窗口對話示意">
       <div class="care-hero-aside-title">ONE LOCAL POINT OF CONTACT</div>
-      <div class="care-hero-phone" aria-live="polite">
-        <div class="phone-shell">
-          <div class="phone-screen">
-            <figure class="phone-slide active" data-chat-slide="0">
-              <img src="care-window-chat-1.jpg" alt="家屬感謝福心提供詳細照護報告與摘要的對話截圖" loading="eager" decoding="async">
-            </figure>
-            <figure class="phone-slide" data-chat-slide="1" aria-hidden="true">
-              <img src="care-window-chat-2.jpg" alt="家屬請福心協助陪同就醫並向長輩解釋藥物資訊的對話截圖" loading="lazy" decoding="async">
-            </figure>
-          </div>
-        </div>
-        <div class="phone-dots" aria-label="對話畫面切換">
-          <button type="button" class="phone-dot active" aria-label="顯示第一張對話截圖" aria-pressed="true" data-chat-dot="0"></button>
-          <button type="button" class="phone-dot" aria-label="顯示第二張對話截圖" aria-pressed="false" data-chat-dot="1"></button>
-        </div>
-        <p class="phone-feedback-caption">真實家庭回饋｜個人資訊經隱私處理</p>
-      </div>
+      <figure class="care-hero-phone fuxin-chat-example">
+  <div class="fuxin-loop-stack">
+<img width="984" height="1599" class="fuxin-illustrated-chat" src="family-line-chat-base.webp" alt="手繪手機裡的英文 LINE 家庭群組對話示意：福心回報到府探視，並協助安排下次陪診。" decoding="async">
+<img class="fuxin-loop-layer fuxin-loop-layer-2" width="555" height="187" src="family-line-chat-reply-2.webp" alt="" aria-hidden="true" decoding="async">
+<img class="fuxin-loop-layer fuxin-loop-layer-3" width="731" height="222" src="family-line-chat-reply-3.webp" alt="" aria-hidden="true" decoding="async">
+<img class="fuxin-loop-layer fuxin-loop-layer-4" width="542" height="246" src="family-line-chat-reply-4.webp" alt="" aria-hidden="true" decoding="async">
+<img class="fuxin-loop-layer fuxin-loop-layer-5" width="531" height="187" src="family-line-chat-reply-5.webp" alt="" aria-hidden="true" decoding="async">
+</div>
+  <div class="fuxin-chat-transcript" lang="en"><p><strong>Fuxin:</strong> We visited Dad today. Here’s a short update and what’s next.</p><p><strong>Family:</strong> Thanks. It helps to know how Dad is doing.</p><p><strong>Family:</strong> Could you go with Dad to his next appointment?</p><p><strong>Fuxin:</strong> Yes. We can meet him at the clinic and let you know how it went.</p><p><strong>Family:</strong> That would help. I can’t be there in person.</p></div>
+</figure>
     </aside>
   </div>
 </section>
@@ -813,37 +824,7 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
       // Keep content readable if animation support encounters unexpected issues.
       window.addEventListener('pagehide',()=>document.documentElement.classList.remove('motion-ready'),{once:true});
     })();
-    (()=>{
-      const slides=[...document.querySelectorAll('[data-chat-slide]')];
-      const dots=[...document.querySelectorAll('[data-chat-dot]')];
-      if(!slides.length || !dots.length) return;
-      let active=0;
-      let timer;
-      const show=(index)=>{
-        active=index;
-        slides.forEach((slide,i)=>{
-          const on=i===index;
-          slide.classList.toggle('active',on);
-          slide.setAttribute('aria-hidden', on ? 'false' : 'true');
-        });
-        dots.forEach((dot,i)=>{
-          const on=i===index;
-          dot.classList.toggle('active',on);
-          dot.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
-      };
-      const autoplay=()=>{
-        if(window.matchMedia('(prefers-reduced-motion: reduce)').matches || slides.length < 2) return;
-        clearInterval(timer);
-        timer=setInterval(()=>show((active+1)%slides.length),5000);
-      };
-      dots.forEach((dot,i)=>dot.addEventListener('click',()=>{
-        show(i);
-        autoplay();
-      }));
-      show(0);
-      autoplay();
-    })();
+
   </script>
 
   <script>
@@ -892,5 +873,22 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
   window.addEventListener('resize',()=>{if(window.innerWidth>1180&&panel.classList.contains('open'))close();},{passive:true});
 })();
 </script>
+<script>(()=>{
+ const art=document.querySelector('.fuxin-loop-stack');
+ const root=document.documentElement;
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!art||!root.classList.contains('fuxin-motion'))return;
+ function boot(){
+  art.setAttribute('data-loop-ready','');
+  if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(([entry])=>{art.toggleAttribute('data-loop-active',entry.isIntersecting);},{threshold:.12});
+   observer.observe(art);
+  }else{art.setAttribute('data-loop-active','');}
+ }
+ const imgs=[...art.querySelectorAll('img')];
+ if(imgs.every(i=>typeof i.decode==='function')){
+  Promise.all(imgs.map(i=>i.decode())).then(()=>{if(!motion.matches)boot();}).catch(()=>root.classList.remove('fuxin-motion'));
+ }else{window.addEventListener('load',()=>{if(!motion.matches)boot();},{once:true});}
+})();</script>
 </body>
 </html>
