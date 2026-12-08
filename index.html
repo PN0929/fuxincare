@@ -103,8 +103,7 @@
     .hero{
       position:relative;overflow:hidden;
       background:
-        linear-gradient(90deg, rgba(251,241,240,.95) 0%, rgba(251,241,240,.90) 38%, rgba(251,241,240,.76) 63%, rgba(251,241,240,.62) 100%),
-        url('福心形象封面.jpg') center right/cover no-repeat;
+        #fffbf6;
     }
     .hero::after{
       content:"";position:absolute;inset:0;
@@ -218,7 +217,7 @@
       .h2{font-size:32px}
       .pain-grid,.step-grid{grid-template-columns:1fr}
       .hero-actions,.contact-actions{flex-direction:column;align-items:stretch}
-      .hero{background:linear-gradient(rgba(251,241,240,.92),rgba(251,241,240,.87)),url('福心形象封面.jpg') center / cover no-repeat}
+      .hero{background:#fffbf6}
       .hero-in{padding-top:82px;padding-bottom:84px;min-height:580px}
       .hero-kicker{font-size:13px;letter-spacing:.02em;padding:10px 14px}
       .btn{width:100%}
@@ -441,12 +440,49 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
 
 </style>
 
-<meta property="og:image" content="https://www.fuxincare.com.tw/og-image.jpg">
+<meta property="og:image" content="https://www.fuxincare.com.tw/fuxin-home-postcards-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="福心照護管理 Fuxin Care Management">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.fuxincare.com.tw/og-image.jpg">
+<meta name="twitter:image" content="https://www.fuxincare.com.tw/fuxin-home-postcards-share.jpg">
+<style>:root{--fux-pc-0:url("/fuxin-home-postcard-1.webp");--fux-pc-1:url("/fuxin-home-postcard-2.webp");--fux-pc-2:url("/fuxin-home-postcard-3.webp");--fux-pc-3:url("/fuxin-home-postcard-4.webp");--fux-pc-4:url("/fuxin-home-postcard-5.webp");}.hero{isolation:isolate;background:#fffbf6}
+.hero::after{display:none}
+.hero .hero-in{min-height:clamp(590px,77vh,690px);padding-top:72px;padding-bottom:90px}
+.fux-postcards{--card-width:clamp(232px,26vw,342px);--gap:clamp(12px,1.8vw,26px);--speed:66s;position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:linear-gradient(174deg,#fffdfa,#fbf2eb)}
+.fux-postcards-track{display:flex;width:max-content;position:absolute;top:50%;left:0;animation:fux-postcards-right var(--speed) linear infinite;will-change:transform}
+.fux-postcards-set{display:flex;gap:var(--gap);padding-right:var(--gap);align-items:center}
+.fux-postcard{flex:none;width:var(--card-width);aspect-ratio:1.24;margin:0;position:relative;border:1px solid #ddccc2;border-radius:10px;overflow:hidden;background:#fffdf8;box-shadow:0 6px 15px #48302c13;transform:rotate(var(--tilt,0deg))}
+.fux-postcard:nth-child(5n+1){--tilt:-4deg;margin-top:18px}
+.fux-postcard:nth-child(5n+2){--tilt:2.5deg;margin-top:-28px}
+.fux-postcard:nth-child(5n+3){--tilt:-2deg;margin-top:24px}
+.fux-postcard:nth-child(5n+4){--tilt:3.5deg;margin-top:-20px}
+.fux-postcard:nth-child(5n+5){--tilt:-1.5deg;margin-top:8px}
+.fux-postcard span{width:100%;height:100%;display:block;background-size:cover;background-position:center;mix-blend-mode:multiply}
+.fux-postcards::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 49% 59% at 50% 49%,#fffaf6f2 0%,#fffaf6df 46%,#fffaf690 76%,#fffaf649 100%)}
+@keyframes fux-postcards-right{from{transform:translate3d(-25%,-50%,0)}to{transform:translate3d(0,-50%,0)}}
+.fux-postcard-control{position:absolute;z-index:2;right:clamp(12px,3vw,38px);bottom:8px;min-height:44px;padding:4px 9px;border:0;background:none;color:#67564f;font:inherit;font-size:13px;cursor:pointer}
+.fux-postcard-control:focus-visible{outline:2px solid #67564f;outline-offset:0;border-radius:5px}
+.hero:has(.fux-postcard-control[aria-pressed="true"]) .fux-postcards-track{animation-play-state:paused}
+@media(max-width:620px){
+  .hero .hero-in{min-height:580px;padding-top:65px;padding-bottom:65px}
+  .fux-postcards{--card-width:188px;--speed:42s}
+  .fux-postcards::after{background:linear-gradient(180deg,#fffaf666 0%,#fffaf6db 27%,#fffaf6e8 50%,#fffaf6b8 71%,#fffaf666 100%)}
+}
+@media(prefers-reduced-motion:reduce){.fux-postcards-track{animation:none;transform:translate3d(-40px,-50%,0);will-change:auto}.fux-postcard-control{display:none}}
+
+/* The card face uses matte white stock; a fine, uneven edge and a paper-thin shadow give it depth. */
+.fux-postcards{background:linear-gradient(174deg,#fdfcfc,#f7f1ef)}
+.fux-postcards::after{background:radial-gradient(ellipse 49% 59% at 50% 49%,#fdfaf9f2 0%,#fdfaf9dc 46%,#fdfaf987 76%,#fdfaf942 100%)}
+.fux-postcard{border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible;filter:drop-shadow(0 1px 0 #bcaeaaad) drop-shadow(0 4px 6px #54474220)}
+.fux-postcard span{mix-blend-mode:normal;background-color:#fdfdfd;clip-path:polygon(.2% 1%,9% .2%,19% .5%,29% .15%,47% .45%,61% .1%,72% .5%,85% .15%,99.4% .6%,99.8% 13%,99.55% 35%,100% 54%,99.7% 74%,99.95% 88%,99.6% 99.2%,86% 99.85%,71% 99.5%,58% 99.85%,40% 99.6%,27% 99.95%,14% 99.55%,.35% 99.85%,.1% 82%,.35% 69%,.05% 49%,.4% 29%,.05% 13%)}
+.fux-postcard-control{display:grid;place-items:center;width:44px;height:44px;padding:0;right:clamp(12px,3vw,38px);bottom:8px;border-radius:50%;border:1px solid #dfd4cf;background:#fffdfcce;color:#66544f}
+.fux-postcard-control:hover{background:#fff}
+.fux-postcard-control .fux-icon-play,.fux-postcard-control[aria-pressed="true"] .fux-icon-pause{display:none}
+.fux-postcard-control[aria-pressed="true"] .fux-icon-play{display:block}
+@media(max-width:620px){.fux-postcards::after{background:linear-gradient(180deg,#fdfaf962 0%,#fdfaf9d6 27%,#fdfaf9e2 50%,#fdfaf9b4 71%,#fdfaf962 100%)}}
+@media(prefers-reduced-motion:reduce){.fux-postcard-control{display:none}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#top">跳至主要內容</a>
@@ -479,6 +515,8 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
 
   <main id="top">
     <section class="hero">
+<div class="fux-postcards" aria-hidden="true"><div class="fux-postcards-track"><div class="fux-postcards-set"><figure class="fux-postcard"><span style="background-image:var(--fux-pc-0)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-1)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-2)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-3)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-4)"></span></figure></div><div class="fux-postcards-set"><figure class="fux-postcard"><span style="background-image:var(--fux-pc-0)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-1)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-2)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-3)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-4)"></span></figure></div><div class="fux-postcards-set"><figure class="fux-postcard"><span style="background-image:var(--fux-pc-0)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-1)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-2)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-3)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-4)"></span></figure></div><div class="fux-postcards-set"><figure class="fux-postcard"><span style="background-image:var(--fux-pc-0)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-1)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-2)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-3)"></span></figure><figure class="fux-postcard"><span style="background-image:var(--fux-pc-4)"></span></figure></div></div></div>
+      
       <div class="wrap hero-in">
         <div class="hero-copy">
           <div class="hero-kicker">台灣全英文遠距家庭照護管家</div>
@@ -495,7 +533,8 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
           <p class="hero-note">主要服務大台北及桃園地區｜可全程英文溝通｜其他地區歡迎洽詢</p>
         </div>
       </div>
-    </section>
+    <button type="button" class="fux-postcard-control" aria-label="暫停背景插圖" aria-pressed="false"><svg class="fux-icon-pause" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="fux-icon-play" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.1-6.5a.85.85 0 0 0 0-1.4L9.2 4.8a.8.8 0 0 0-1.2.7Z"/></svg></button>
+</section>
 
     <section class="section alt">
       <div class="wrap">
@@ -777,5 +816,6 @@ a.fuxin-line-cta:hover .fuxin-line-icon{color:#fff!important}
   window.addEventListener('resize',()=>{if(window.innerWidth>1180&&panel.classList.contains('open'))close();},{passive:true});
 })();
 </script>
+<script>const pc=document.querySelector(".fux-postcard-control");pc.addEventListener("click",()=>{const pause=pc.getAttribute("aria-pressed")!=="true";pc.setAttribute("aria-pressed",String(pause));pc.setAttribute("aria-label",pause?"播放背景插圖":"暫停背景插圖");});</script>
 </body>
 </html>
