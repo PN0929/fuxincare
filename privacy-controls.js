@@ -13,12 +13,12 @@
   const english = /^\/en(?:-|\.html)/.test(location.pathname) ||
     /^en\b/i.test(document.documentElement.lang) || (isPolicy && location.hash === '#english');
   const words = english ? {
-    heading: 'Analytics cookies', desc: 'Allow optional analytics to help us see which guides people read.',
-    allow: 'Agree', decline: 'Decline and close', settings: 'Cookie settings', allowed: 'Analytics is on.',
+    heading: 'Analytics cookies', desc: 'Analytics is on by default to help us see which guides people read. You can turn it off.',
+    allow: 'Agree', decline: 'Decline', settings: 'Cookie settings', allowed: 'Analytics stays on.',
     declined: 'Analytics is off.', privacy: 'Privacy Policy',
   } : {
-    heading: '分析用 Cookie', desc: '允許分析用 Cookie，能幫助福心了解哪些文章有人閱讀。',
-    allow: '同意', decline: '不同意，關閉', settings: 'Cookie 設定', allowed: '已允許分析。',
+    heading: '分析用 Cookie', desc: '本站預設開啟分析，幫助福心了解哪些文章有人閱讀。你可以關閉。',
+    allow: '同意', decline: '不同意', settings: 'Cookie 設定', allowed: '分析維持開啟。',
     declined: '已關閉分析。', privacy: '隱私權政策',
   };
 
@@ -44,8 +44,9 @@
     try { return new URL(document.referrer).origin + '/'; } catch { return ''; }
   }
   function apply() {
-    window[optOut] = choice !== 'allow';
-    if (choice !== 'allow') {
+    const declined = choice === 'decline';
+    window[optOut] = declined;
+    if (declined) {
       clearCookies();
       return;
     }
